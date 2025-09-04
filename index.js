@@ -5,11 +5,11 @@ const {GoogleGenAI} = require('@google/genai')
 
 const client = new Client({
     intents: [
-        // guilds mane server er bishoye information AI er jana thake j server name ki, koto member ache ETC
+        
         GatewayIntentBits.Guilds,
-        // guildsMessage mane server a joto message asbe ta AI janbe j kono/ki ki message asbe
+       
         GatewayIntentBits.GuildMessages,
-        //messageContent er madhome server a jei message asche sei message er vitore content ki seta jante MessageContent use kora hoy
+        
         GatewayIntentBits.MessageContent
     ]
 })
@@ -36,7 +36,7 @@ client.once("ready", () => {
     console.log('Bot is ready')
 })
 
-// servre a jei message sent hobe ba asbe seta take log kora holo
+
 client.on('messageCreate', async (message) => {
     const isBot = message.author.bot
     if(isBot) return
